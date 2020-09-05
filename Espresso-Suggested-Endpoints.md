@@ -1,0 +1,1 @@
+This page will contain the endpoints (and HTTP verbs necessary) for Espresso.
