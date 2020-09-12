@@ -1,4 +1,6 @@
-**This is a miscellaneous collection of tech resources that have been useful**
+### Miscellaneous collection of tech resources ###
+
+**Automated testing**
 
 <em>unittest — Unit testing framework</em>  
 <https://docs.python.org/3/library/unittest.html>
@@ -8,3 +10,12 @@
 
 <em>Welcome to nose2</em>  
 <https://docs.nose2.io/en/latest/index.html>
+
+**CORS (cross origin resource sharing)**
+
+<em>Cross-origin resource sharing</em>  
+<https://en.wikipedia.org/wiki/Cross-origin_resource_sharing>
+
+<em>Flask-Cors 3.0.0</em>  
+<https://pypi.org/project/Flask-Cors/>
+
