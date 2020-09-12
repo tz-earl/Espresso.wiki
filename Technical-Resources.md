@@ -16,6 +16,11 @@
 <em>Cross-origin resource sharing</em>  
 <https://en.wikipedia.org/wiki/Cross-origin_resource_sharing>
 
+**Flask Resources**
+
+<em>Modular Applications with Blueprints</em>
+<https://flask.palletsprojects.com/en/1.1.x/blueprints/>
+
 <em>Flask-Cors 3.0.0</em>  
 <https://pypi.org/project/Flask-Cors/>
 
