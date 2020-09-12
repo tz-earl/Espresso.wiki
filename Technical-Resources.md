@@ -19,3 +19,5 @@
 <em>Flask-Cors 3.0.0</em>  
 <https://pypi.org/project/Flask-Cors/>
 
+<em>API Docs</em> (for Flask-Cors)  
+<https://flask-cors.corydolphin.com/en/latest/api.html>
