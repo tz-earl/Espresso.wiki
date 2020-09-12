@@ -18,10 +18,10 @@
 
 **Flask Resources**
 
-<em>Modular Applications with Blueprints</em>
+<em>Modular Applications with Blueprints</em>  
 <https://flask.palletsprojects.com/en/1.1.x/blueprints/>
 
-<em>Flask-Cors 3.0.0</em>  
+<em>Flask-Cors 3.0.0</em> 
 <https://pypi.org/project/Flask-Cors/>
 
 <em>API Docs</em> (for Flask-Cors)  
