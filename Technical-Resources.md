@@ -22,6 +22,9 @@
 <em>API Docs</em> (for Flask-Cors)  
 <https://flask-cors.corydolphin.com/en/latest/api.html>  
 
+<em>CORS : Understanding Cross Origin Resource Sharing</em>  
+<https://www.arbazsiddiqui.me/cors-understanding-cross-origin-resource-sharing/>
+
 **Flask Resources**
 
 <em>Modular Applications with Blueprints</em>  
