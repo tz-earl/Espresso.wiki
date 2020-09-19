@@ -55,5 +55,15 @@ Examples of returned json.
 }
 ~~~~~
 
+(3) The sad path with an internal server error, e.g. database table does not exist.
+
+~~~~~
+{
+  "error-string": "(psycopg2.errors.UndefinedTable) relation \"restaurant\" does not exist . . . . 
+  "message": "Server failure: list of restaurants could not be retrieved", 
+  "success": false
+}
+~~~~~
+
 
 **/restaurant/{:id}** - **GET** - List single restaurant. Return all of its fields.  
