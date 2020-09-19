@@ -1,6 +1,6 @@
 Endpoints (and HTTP verbs necessary) for Espresso that have been implemented.
 
-<h3>/restaurants GET</h3>
+<h2>/restaurants GET</h2>
 
 List all restaurants, returning all fields for each.
 
@@ -66,4 +66,6 @@ Examples of returned json.
 ~~~~~
 
 
-**/restaurant/{:id}** - **GET** - List single restaurant. Return all of its fields.  
+<h2>/restaurant/{:id}  GET<h2>
+
+List a single restaurant. Return all of its fields.  
