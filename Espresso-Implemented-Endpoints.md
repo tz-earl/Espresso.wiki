@@ -1,0 +1,51 @@
+Endpoints (and HTTP verbs necessary) for Espresso that have been implemented.
+
+<h3>/restaurants GET</h3>
+
+List all restaurants, returning all fields for each.
+
+No input arguments.
+
+In all cases the returned object contains a `success` boolean property at the top-level.
+
+Examples of returned json.
+
+(1) The happy path returning two restaurants.
+
+~~~~~
+{
+  "restaurants": [
+    {
+      "city": "San Francisco", 
+      "date_established": "August 2020", 
+      "email": null, 
+      "id": 7, 
+      "name": "Herbal", 
+      "phone_num": "(415) 896-4839", 
+      "state": "CA", 
+      "street": "448 Larkin St", 
+      "suite": null, 
+      "website": "https://www.herbalrestaurant.com/", 
+      "zip_code": "94102"
+    }, 
+    {
+      "city": "San Francisco", 
+      "date_established": "Pre 2004", 
+      "email": null, 
+      "id": 8, 
+      "name": "Chutney", 
+      "phone_num": "(415) 931-5541", 
+      "state": "CA", 
+      "street": "511 Jones St", 
+      "suite": null, 
+      "website": "https://www.chutneysanfrancisco.com/", 
+      "zip_code": "94102"
+    }
+  ], 
+  "success": true
+}
+~~~~~
+
+
+
+**/restaurant/{:id}** - **GET** - List single restaurant. Return all of its fields.  
