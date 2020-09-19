@@ -46,6 +46,14 @@ Examples of returned json.
 }
 ~~~~~
 
+(2) The happy path when there are no restaurants.
+
+~~~~~
+{
+  "restaurants": [], 
+  "success": true
+}
+~~~~~
 
 
 **/restaurant/{:id}** - **GET** - List single restaurant. Return all of its fields.  
