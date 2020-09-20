@@ -50,3 +50,8 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Master the JavaScript Interview: What is a Promise?</em>  
 <https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-promise-27fc71e77261>
 
+**REST API Examples**  
+
+<em>OMDB API (movies)</em>  
+<http://www.omdbapi.com/>
+
