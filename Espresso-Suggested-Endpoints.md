@@ -1,5 +1,5 @@
 This page will contain possbile endpoints (and HTTP verbs necessary) for Espresso.
 
-**/restaurant/create** - **POST** - Create new restaurant.  
-**/restaurant/{:id}** - **PUT** - Update restaurant.  
-**/restaurant/{:id}** - **DELETE** - Delete current restaurant.  
+**/restaurants/create** - **POST** - Create new restaurant.  
+**/restaurants/{:id}** - **PUT** - Update restaurant.  
+**/restaurants/{:id}** - **DELETE** - Delete current restaurant.  
