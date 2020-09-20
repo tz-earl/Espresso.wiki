@@ -65,7 +65,52 @@ Examples of returned json.
 }
 ~~~~~
 
-
 <h2>/restaurant/{:id}  GET<h2>
 
 List a single restaurant. Return all of its fields.  
+
+One input argument {:id} consisting of a positive integer that uniquely identifies the restaurant.
+
+Examples of returned json.
+
+(1) The happy path returning an existing restaurant.
+
+~~~~~
+{
+  "restaurant": {
+    "city": "San Francisco", 
+    "date_established": "Pre 2004", 
+    "email": null, 
+    "id": 2, 
+    "name": "Chutney", 
+    "phone_num": "(415) 931-5541", 
+    "state": "CA", 
+    "street": "511 Jones St", 
+    "suite": null, 
+    "website": "https://www.chutneysanfrancisco.com/", 
+    "zip_code": "94102"
+  }, 
+  "success": true
+}
+~~~~~
+
+(2) The sad path for a non-existent restaurant.
+
+~~~~~
+{
+  "message": "No restaurant with id 6 found", 
+  "success": false
+}
+~~~~~
+
+(3) The sad path for a non-integer input argument.
+
+~~~~~
+{
+  "error-string": "(psycopg2.errors.InvalidTextRepresentation) invalid input syntax for integer: \"xyz\" . . . . 
+  "message": "Server failure: restaurant with id number xyz could not be retrieved", 
+  "success": false
+}
+~~~~~
+
+
