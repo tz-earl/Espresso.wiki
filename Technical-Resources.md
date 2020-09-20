@@ -55,3 +55,6 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>OMDB API (movies)</em>  
 <http://www.omdbapi.com/>
 
+<em>Stripe API</em>  
+<https://stripe.com/docs/api>
+
