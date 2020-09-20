@@ -25,7 +25,18 @@
 <em>CORS : Understanding Cross Origin Resource Sharing</em>  
 <https://www.arbazsiddiqui.me/cors-understanding-cross-origin-resource-sharing/>
 
+<em>Mozilla Developer Network Documentation on CORS<em>  
+<https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS>  
+
 **Flask Resources**
 
-<em>Modular Applications with Blueprints</em>  
-<https://flask.palletsprojects.com/en/1.1.x/blueprints/>
+<em>Modular Applications with Blueprints</em>   
+<https://flask.palletsprojects.com/en/1.1.x/blueprints/>  
+
+**Client Resources (HTML/CSS/JS)**  
+
+<em>Example fetch api</em>  
+<https://developers.google.com/web/updates/2015/03/introduction-to-fetch>
+
+<em>Mozilla Developer Network</em>  
+<https://developer.mozilla.org/>
