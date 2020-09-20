@@ -4,7 +4,7 @@ Ryan and I are experimenting with using a GitHub wiki as a document repository.
 
 [Use Cases](https://github.com/tz-earl/Espresso/wiki/Use-Cases-for-Espresso)
 
-[Implemented Endpoints](https://github.com/tz-earl/Espresso/wiki/Espresso-Implemented-Endpoints)
+[API Implemented Endpoints](https://github.com/tz-earl/Espresso/wiki/API-Implemented-Endpoints)
 
 [Suggested Endpoints](https://github.com/tz-earl/Espresso/wiki/Espresso-Suggested-Endpoints)
 
