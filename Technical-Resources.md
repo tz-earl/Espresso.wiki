@@ -40,3 +40,13 @@
 
 <em>Mozilla Developer Network</em>  
 <https://developer.mozilla.org/>
+
+<em>Using Fetch in JavaScript</em>  
+<https://medium.com/javascript-in-plain-english/using-fetch-in-javascript-c22f0c426753>
+
+<em>How to make HTTP requests using Fetch API and Promises</em>  
+https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and-promises-b0ca7370a444
+
+<em>Master the JavaScript Interview: What is a Promise?</em>  
+<https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-promise-27fc71e77261>
+
