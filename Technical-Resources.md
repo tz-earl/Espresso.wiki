@@ -11,6 +11,11 @@
 <em>Welcome to nose2</em>  
 <https://docs.nose2.io/en/latest/index.html>
 
+**Logging**
+
+<em>logging — Logging facility for Python</em>  
+<https://docs.python.org/3.5/library/logging.html>
+
 **CORS (cross origin resource sharing)**
 
 <em>Cross-origin resource sharing</em>  
