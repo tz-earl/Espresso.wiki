@@ -59,7 +59,6 @@ Examples of returned json.
 
 ~~~~~
 {
-  "error-string": "(psycopg2.errors.UndefinedTable) relation \"restaurant\" does not exist . . . . 
   "message": "Server failure: list of restaurants could not be retrieved", 
   "success": false
 }
