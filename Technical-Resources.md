@@ -38,6 +38,9 @@
 <em>Example fetch api</em>  
 <https://developers.google.com/web/updates/2015/03/introduction-to-fetch>
 
+<em>fetch api: POST in JSON</em>  
+<https://gomakethings.com/how-to-send-data-to-an-api-with-the-vanilla-js-fetch-method/#:~:text=Sending%20data%20as%20a%20JSON%20object%20%23&text=For%20your%20headers%5B'Content,POST'%2C%20body%3A%20JSON.>
+
 <em>Mozilla Developer Network</em>  
 <https://developer.mozilla.org/>
 
