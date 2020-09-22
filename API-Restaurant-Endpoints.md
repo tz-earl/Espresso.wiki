@@ -106,7 +106,6 @@ Examples of returned json.
 
 ~~~~~
 {
-  "error-string": "(psycopg2.errors.InvalidTextRepresentation) invalid input syntax for integer: \"xyz\" . . . . 
   "message": "Server failure: restaurant with id number xyz could not be retrieved", 
   "success": false
 }
