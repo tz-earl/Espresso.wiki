@@ -8,7 +8,7 @@ No input arguments.
 
 In all cases the returned object contains a `success` boolean property at the top-level.
 
-Examples of returned json.
+Examples of returned json. The `id` property is a non-negative integer. The `name` property is not blank or null. All other properties are free-form strings that may be empty or null.
 
 (1) The happy path returning two restaurants.
 
