@@ -111,4 +111,33 @@ Examples of returned json.
 }
 ~~~~~
 
+<h2>/restaurants/create - POST</h2>
+
+Create a restaurant, returning an object that contains a `success` boolean property and a message.
+
+An example of json for the request is below. The `name` property is required and may not be blank or null. All other properties are free-form strings that may be missing or empty or null.
+
+(1) The happy path with a restaurant created.
+
+Example of json in the body of the post request:
+
+~~~~~
+{
+  "name": "Restaurant Chinois",
+  "street": "999 Hackensack St",
+  "city": "Wood-Ridge",
+  "state": "NJ",
+  "phone_num": "201-555-7777",
+  "website": "www.chinois-nj.com",
+  "email": "chinois-nj@gmail.com"
+}
+~~~~~
+
+and the resulting json response:
+
+{
+  "success": true,
+  "message": "Restaurant created with name: Restaurant Chinois"
+}
+
 
