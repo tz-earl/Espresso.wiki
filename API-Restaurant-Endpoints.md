@@ -10,7 +10,7 @@ In all cases the returned object contains a `success` boolean property at the to
 
 Examples of returned json are below. The `id` property is a non-negative integer. The `name` property is not blank or null. All other properties are free-form strings that may be empty or null.
 
-(1) The happy path returning two restaurants.
+(1) The happy path returning two restaurants, status code 200
 
 ~~~~~
 {
@@ -46,7 +46,7 @@ Examples of returned json are below. The `id` property is a non-negative integer
 }
 ~~~~~
 
-(2) The happy path when there are no restaurants.
+(2) The happy path when there are no restaurants, status code 200
 
 ~~~~~
 {
@@ -55,7 +55,7 @@ Examples of returned json are below. The `id` property is a non-negative integer
 }
 ~~~~~
 
-(3) The sad path with an internal server error, e.g. database table does not exist.
+(3) The sad path with an internal server error, e.g. database table does not exist, status code 500
 
 ~~~~~
 {
@@ -72,7 +72,7 @@ One input argument {:id} consisting of a positive integer that uniquely identifi
 
 Examples of returned json.
 
-(1) The happy path returning an existing restaurant.
+(1) The happy path returning an existing restaurant, status code 200
 
 ~~~~~
 {
@@ -93,7 +93,7 @@ Examples of returned json.
 }
 ~~~~~
 
-(2) The sad path for a non-existent restaurant.
+(2) The sad path for a non-existent restaurant, status code 404
 
 ~~~~~
 {
@@ -102,7 +102,7 @@ Examples of returned json.
 }
 ~~~~~
 
-(3) The sad path for a non-integer input argument.
+(3) The sad path for a non-integer input argument, status code 400
 
 ~~~~~
 {
@@ -117,7 +117,7 @@ Create a restaurant, returning an object that contains a `success` boolean prope
 
 An example of json for the request is below. The `name` property is required and may not be blank or null. All other properties are free-form strings that may be omitted or empty or null.
 
-(1) The happy path with a restaurant created.
+(1) The happy path with a restaurant created, status code 200
 
 Example of json in the body of the post request:
 
@@ -142,7 +142,7 @@ and the resulting json response:
 }
 ~~~~~
 
-(2) A sad path where the name of the restaurant is missing or blank.
+(2) A sad path where the name of the restaurant is missing or blank, status code 400
 
 The json response:
 
