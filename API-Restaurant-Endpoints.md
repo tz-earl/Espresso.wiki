@@ -113,9 +113,9 @@ Examples of returned json.
 
 <h2>/restaurants/create - POST</h2>
 
-Create a restaurant, returning an object that contains a `success` boolean property and a message.
+Create a restaurant, returning an object that contains a `success` boolean property and a `message`.
 
-An example of json for the request is below. The `name` property is required and may not be blank or null. All other properties are free-form strings that may be missing or empty or null.
+An example of json for the request is below. The `name` property is required and may not be blank or null. All other properties are free-form strings that may be omitted or empty or null.
 
 (1) The happy path with a restaurant created.
 
@@ -135,9 +135,22 @@ Example of json in the body of the post request:
 
 and the resulting json response:
 
+~~~~~
 {
   "success": true,
   "message": "Restaurant created with name: Restaurant Chinois"
 }
+~~~~~
+
+(2) A sad path where the name of the restaurant is missing or blank.
+
+The json response:
+
+~~~~~
+{
+  "success": false,
+  "message": "Name of restaurant is required"
+}
+~~~~~
 
 
