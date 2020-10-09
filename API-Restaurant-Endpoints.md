@@ -153,4 +153,43 @@ The json response:
 }
 ~~~~~
 
+<h2>/restaurants/{:id} - PUT</h2>
+
+Update a restaurant, returning an object that contains a `success` boolean property and a `message`.
+
+An example of json for the request is below. If the `name` property is present, it may not be an empty string or null. All other properties are optional free-form strings that may be empty strings or null.
+
+**(1) The happy path with a restaurant updated, status code 200**
+
+Example of json in the body of the post request:
+
+~~~~~
+{
+  "website": "www.mexicano-nj.com",
+  "email": "mexicano-nj@gmail.com"
+}
+~~~~~
+
+and the resulting json response:
+
+~~~~~
+{
+  "success": true,
+  "id": "13"
+  "message": "Restaurant updated: Restaurant Mexicano"
+}
+~~~~~
+
+**(2) A sad path where the name of the restaurant is an empty string, status code 400**
+
+The json response:
+
+~~~~~
+{
+  "success": false,
+  "id": "13"
+  "message": "Name of restaurant may not be a blank string"
+}
+~~~~~
+
 
