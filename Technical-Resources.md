@@ -69,3 +69,7 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Stripe API</em>  
 <https://stripe.com/docs/api>
 
+**Data Modeling**  
+
+<em>Entity–relationship model</em>
+<https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model>
