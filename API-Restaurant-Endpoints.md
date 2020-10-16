@@ -192,4 +192,31 @@ The json response:
 }
 ~~~~~
 
+<h2>/restaurants/{:id} - DELETE</h2>
+
+One input argument {:id} consisting of a positive integer that uniquely identifies the restaurant.
+
+Delete the restaurant with the given id, returning an object that contains a `success` boolean property and a `message`.
+
+Examples of returned json.
+
+**(1) The happy path with a restaurant deleted, status code 200**
+
+~~~~~
+{
+  "success": true,
+  "id": "13"
+  "message": "Restaurant deleted: Restaurant Mexicano"
+}
+~~~~~
+
+**(2) A sad path where the id of the restaurant is not found, status code 404**
+
+~~~~~
+{
+  "success": false,
+  "id": "17"
+  "message": "Could not delete restaurant: no restaurant with id 17 found"
+}
+~~~~~
 
