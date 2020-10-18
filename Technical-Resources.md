@@ -33,12 +33,12 @@
 <em>Mozilla Developer Network Documentation on CORS<em>  
 <https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS>  
 
-**Flask Resources**
+**Flask**
 
 <em>Modular Applications with Blueprints</em>   
 <https://flask.palletsprojects.com/en/1.1.x/blueprints/>  
 
-**Client Resources (HTML/CSS/JS)**  
+**Client (HTML / CSS / JS)**  
 
 <em>Example fetch api</em>  
 <https://developers.google.com/web/updates/2015/03/introduction-to-fetch>
@@ -71,5 +71,10 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 
 **Data Modeling**  
 
-<em>Entity–relationship model</em>
+<em>Entity–relationship model</em>  
 <https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model>
+
+**Security**
+
+<em>Security Intro | FastAPI</em>  
+<https://fastapi.tiangolo.com/tutorial/security/>
