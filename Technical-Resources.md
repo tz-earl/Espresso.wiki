@@ -81,3 +81,6 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 
 <em>Auth0 Review | Capterra</em>  
 <https://www.capterra.com/p/154900/Auth0/reviews/>
+
+<em>OWASP Top Ten (Open Web Application Security Project)</em>  
+<https://owasp.org/www-project-top-ten/>
