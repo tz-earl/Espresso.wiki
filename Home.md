@@ -10,4 +10,4 @@ Ryan and I are experimenting with using a GitHub wiki as a document repository.
 
 [Data Model, Database Schema](https://github.com/tz-earl/Espresso/wiki/Data-Model,-Database-Schema)
 
-[Technical Readings](https://github.com/tz-earl/Espresso/wiki/Technical-Resources)
+[Technical Readings](https://github.com/tz-earl/Espresso/wiki/Technical-Readings)
