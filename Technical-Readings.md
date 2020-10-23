@@ -76,6 +76,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 
 **Security**
 
+<em>OWASP Top Ten (Open Web Application Security Project)</em>  
+<https://owasp.org/www-project-top-ten/>
+
 <em>Security Intro | FastAPI</em>  
 <https://fastapi.tiangolo.com/tutorial/security/>
 
@@ -85,5 +88,6 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Auth0 Review | Capterra</em>  
 <https://www.capterra.com/p/154900/Auth0/reviews/>
 
-<em>OWASP Top Ten (Open Web Application Security Project)</em>  
-<https://owasp.org/www-project-top-ten/>
+<em>JWT (JSON Web Tokens)</em>  
+<https://jwt.io/>
+
