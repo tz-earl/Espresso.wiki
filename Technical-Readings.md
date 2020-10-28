@@ -82,15 +82,20 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Security Intro | FastAPI</em>  
 <https://fastapi.tiangolo.com/tutorial/security/>
 
+<em>JWT (JSON Web Tokens)</em>  
+<https://jwt.io/>
+
+**Auth0**
+
 <em>Create a Tenant and Learn the Basics | Auth0</em>  
 <https://auth0.com/docs/get-started/learn-the-basics>
 
 <em>Mobile + API | Auth0</em>  
 <https://auth0.com/docs/architecture-scenarios/mobile-api>
 
+<em>Mobile + API: Solutions Overview | Auth0</em>  
+<https://auth0.com/docs/architecture-scenarios/mobile-api/part-1#api-authentication-and-authorization>
+
 <em>Auth0 Review | Capterra</em>  
 <https://www.capterra.com/p/154900/Auth0/reviews/>
-
-<em>JWT (JSON Web Tokens)</em>  
-<https://jwt.io/>
 
