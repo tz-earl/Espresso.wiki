@@ -85,6 +85,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Create a Tenant and Learn the Basics | Auth0</em>  
 <https://auth0.com/docs/get-started/learn-the-basics>
 
+<em>Mobile + API</em>  
+<https://auth0.com/docs/architecture-scenarios/mobile-api>
+
 <em>Auth0 Review | Capterra</em>  
 <https://www.capterra.com/p/154900/Auth0/reviews/>
 
