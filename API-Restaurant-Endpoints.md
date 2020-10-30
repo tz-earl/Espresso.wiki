@@ -82,6 +82,9 @@ Examples of returned json.
 
 ~~~~~
 {
+  "api_version": "1.0",
+  "id": "2",
+  "message": null,
   "restaurant": {
     "city": "San Francisco", 
     "date_established": "Pre 2004", 
@@ -103,7 +106,10 @@ Examples of returned json.
 
 ~~~~~
 {
-  "message": "No restaurant with id 6 found", 
+  "api_version": "1.0",
+  "id": "6",
+  "message": "No restaurant with id 6 found",
+  "restaurant": null,
   "success": false
 }
 ~~~~~
@@ -112,7 +118,10 @@ Examples of returned json.
 
 ~~~~~
 {
-  "message": "Server failure: restaurant with id number xyz could not be retrieved", 
+  "api_version": "1.0",
+  "id": "xyz",
+  "message": "Server failure: restaurant with id number xyz could not be retrieved",
+  "restaurant": null,
   "success": false
 }
 ~~~~~
