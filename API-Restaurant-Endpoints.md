@@ -138,7 +138,7 @@ Example of json in the body of the post request:
 
 ~~~~~
 {
-  "name": "Restaurant Chinois",
+  "name": "Kraving Kebab Pizza",
   "street": "999 Hackensack St",
   "city": "Wood-Ridge",
   "state": "NJ",
@@ -152,8 +152,10 @@ and the resulting json response:
 
 ~~~~~
 {
-  "success": true,
-  "message": "Restaurant created with name: Restaurant Chinois"
+  "api_version": "1.0",
+  "id": 6,
+  "message": "Restaurant created with name: Kraving Kebab Pizza",
+  "success": true
 }
 ~~~~~
 
@@ -163,6 +165,8 @@ The json response:
 
 ~~~~~
 {
+  "api_version": "1.0",
+  "id": null,
   "success": false,
   "message": "Name of restaurant is required"
 }
@@ -189,9 +193,11 @@ and the resulting json response:
 
 ~~~~~
 {
-  "success": true,
-  "id": "13"
-  "message": "Restaurant updated: Restaurant Mexicano"
+  "api_version": "1.0",
+  "id": 6,
+  "message": "Restaurant updated: Kraving Kebab Pizza",
+  "restaurant": null,
+  "success": true
 }
 ~~~~~
 
@@ -201,9 +207,11 @@ The json response:
 
 ~~~~~
 {
-  "success": false,
-  "id": "13"
-  "message": "Name of restaurant may not be a blank string"
+  "api_version": "1.0",
+  "id": 6,
+  "message": "Name of restaurant may not be blank",
+  "restaurant": null,
+  "success": false
 }
 ~~~~~
 
