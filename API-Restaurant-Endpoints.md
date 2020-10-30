@@ -14,6 +14,8 @@ Examples of returned json are below. The `id` property is a non-negative integer
 
 ~~~~~
 {
+  "api_version": "1.0",
+  "message": null,
   "restaurants": [
     {
       "city": "San Francisco", 
@@ -50,6 +52,8 @@ Examples of returned json are below. The `id` property is a non-negative integer
 
 ~~~~~
 {
+  "api_version": "1.0",
+  "message": null,
   "restaurants": [], 
   "success": true
 }
@@ -59,7 +63,9 @@ Examples of returned json are below. The `id` property is a non-negative integer
 
 ~~~~~
 {
-  "message": "Server failure: list of restaurants could not be retrieved", 
+  "api_version": "1.0",
+  "message": "Server failure: list of restaurants could not be retrieved",
+  "restaurants": null,
   "success": false
 }
 ~~~~~
