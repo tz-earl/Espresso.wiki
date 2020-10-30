@@ -227,9 +227,11 @@ Examples of returned json.
 
 ~~~~~
 {
-  "success": true,
-  "id": "13"
-  "message": "Restaurant deleted: Restaurant Mexicano"
+  "api_version": "1.0",
+  "id": "6",
+  "message": "Restaurant deleted: Kraving Kebab Pizza",
+  "restaurant": null,
+  "success": true
 }
 ~~~~~
 
@@ -237,9 +239,11 @@ Examples of returned json.
 
 ~~~~~
 {
-  "success": false,
-  "id": "17"
-  "message": "Could not delete restaurant: no restaurant with id 17 found"
+  "api_version": "1.0",
+  "id": "6",
+  "message": "No restaurant with id 6 found",
+  "restaurant": null,
+  "success": false
 }
 ~~~~~
 
