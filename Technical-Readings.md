@@ -96,6 +96,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Mobile + API: Solutions Overview | Auth0</em>  
 <https://auth0.com/docs/architecture-scenarios/mobile-api/part-1#api-authentication-and-authorization>
 
+<em>Mobile + API: API and Mobile Configuration | Auth0</em>  
+<https://auth0.com/docs/architecture-scenarios/mobile-api/part-3#implement-the-mobile-app>
+
 <em>Authorization Code Flow with Proof Key for Code Exchange (PKCE)</em>  
 <https://auth0.com/docs/flows/authorization-code-flow-with-proof-key-for-code-exchange-pkce>
 
