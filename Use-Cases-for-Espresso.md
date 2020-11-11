@@ -14,8 +14,8 @@ What information should be contained in a restaurant? For starters,
 
 What information should be contained in a review?
 
-- Reviewer id (required)
-- Restaurant id (required)
+- Reviewer id (required, possibly email address)
+- Restaurant id (required, positive integer)
 - Rating
 - Comment
 - Date written
