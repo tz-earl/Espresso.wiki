@@ -1,4 +1,4 @@
-(1) Allow the ability to create a restaurant from the application, using proper endpoints.
+**(1) Allow the ability to create a restaurant from the application, using proper endpoints.**
 
 What information should be contained in a restaurant? For starters,
 
@@ -8,4 +8,15 @@ What information should be contained in a restaurant? For starters,
 - Website
 - Email
 - Established
+<br />  
+
+**(2) Allow the ability to create an espresso review using proper endpoints.**
+
+What information should be contained in a review?
+
+- Reviewer id (required)
+- Restaurant id (required)
+- Rating
+- Comment
+- Date written
 
