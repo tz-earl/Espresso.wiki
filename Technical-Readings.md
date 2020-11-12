@@ -109,3 +109,6 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 
 <em>ISO 8601 (Representation of dates and times)</em>  
 <https://en.wikipedia.org/wiki/ISO_8601>
+
+<em>The Twelve-Factor App</em>  
+<https://12factor.net/>
