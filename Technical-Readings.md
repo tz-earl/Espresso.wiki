@@ -105,6 +105,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Auth0 Review | Capterra</em>  
 <https://www.capterra.com/p/154900/Auth0/reviews/>
 
+<em>Espresso Reviews API (Test Application)</em>  
+<https://manage.auth0.com/dashboard/us/espresso-dev/applications/FesDY45isfIHdoSEZ1dwuVFyTh6zkgRJ/quickstart>
+
 **Miscellaneous**
 
 <em>ISO 8601 (Representation of dates and times)</em>  
