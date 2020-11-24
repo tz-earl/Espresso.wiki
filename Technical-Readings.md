@@ -108,6 +108,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Espresso Reviews API (Test Application)</em>  
 <https://manage.auth0.com/dashboard/us/espresso-dev/applications/FesDY45isfIHdoSEZ1dwuVFyTh6zkgRJ/quickstart>
 
+<em>Custom Signup | Using the API</em>  
+<https://auth0.com/docs/libraries/custom-signup#using-the-api>
+
 **Miscellaneous**
 
 <em>ISO 8601 (Representation of dates and times)</em>  
