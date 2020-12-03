@@ -14,11 +14,12 @@ Examples of returned json are below. The `id` property is a non-negative integer
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "message": null,
   "restaurants": [
     {
       "city": "San Francisco", 
+      "creator": "barista-test-user@outlook.com",
       "date_established": "August 2020", 
       "email": null, 
       "id": 7, 
@@ -32,6 +33,7 @@ Examples of returned json are below. The `id` property is a non-negative integer
     }, 
     {
       "city": "San Francisco", 
+      "creator": "barista-test-user@outlook.com",
       "date_established": "Pre 2004", 
       "email": null, 
       "id": 8, 
@@ -52,7 +54,7 @@ Examples of returned json are below. The `id` property is a non-negative integer
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "message": null,
   "restaurants": [], 
   "success": true
@@ -63,7 +65,7 @@ Examples of returned json are below. The `id` property is a non-negative integer
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "message": "Server failure: list of restaurants could not be retrieved",
   "restaurants": null,
   "success": false
@@ -82,11 +84,12 @@ Examples of returned json.
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": "2",
   "message": null,
   "restaurant": {
     "city": "San Francisco", 
+    "creator": "barista-test-user@outlook.com",
     "date_established": "Pre 2004", 
     "email": null, 
     "id": 2, 
@@ -106,7 +109,7 @@ Examples of returned json.
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": "6",
   "message": "No restaurant with id 6 found",
   "restaurant": null,
@@ -118,7 +121,7 @@ Examples of returned json.
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": "xyz",
   "message": "Server failure: restaurant with id number xyz could not be retrieved",
   "restaurant": null,
@@ -145,6 +148,7 @@ Example of json in the body of the post request:
   "phone_num": "201-555-7777",
   "website": "www.chinois-nj.com",
   "email": "chinois-nj@gmail.com"
+  "creator": "barista-test-user@outlook.com",
 }
 ~~~~~
 
@@ -152,7 +156,7 @@ and the resulting json response:
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": 6,
   "message": "Restaurant created with name: Kraving Kebab Pizza",
   "success": true
@@ -165,7 +169,7 @@ The json response:
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": null,
   "success": false,
   "message": "Name of restaurant is required"
@@ -193,7 +197,7 @@ and the resulting json response:
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": 6,
   "message": "Restaurant updated: Kraving Kebab Pizza",
   "restaurant": null,
@@ -207,7 +211,7 @@ The json response:
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": 6,
   "message": "Name of restaurant may not be blank",
   "restaurant": null,
@@ -227,7 +231,7 @@ Examples of returned json.
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": "6",
   "message": "Restaurant deleted: Kraving Kebab Pizza",
   "restaurant": null,
@@ -239,7 +243,7 @@ Examples of returned json.
 
 ~~~~~
 {
-  "api_version": "1.0",
+  "api_version": "2.0",
   "id": "6",
   "message": "No restaurant with id 6 found",
   "restaurant": null,
