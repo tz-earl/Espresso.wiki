@@ -1,4 +1,8 @@
-Endpoints (and HTTP verbs necessary) for Espresso that have been implemented.
+<br />
+
+**Endpoints and HTTP verbs used for Espresso restaurants that have been implemented.**
+
+**N.B. All input string fields are silently truncated to 255 characters without reporting an error or raising an exception**
 
 <h2>/restaurants - GET</h2>
 
@@ -72,7 +76,7 @@ Examples of returned json are below. The `id` property is a non-negative integer
 }
 ~~~~~
 
-<h2>/restaurant/{:id} - GET<h2>
+<h2>/restaurant/{:id} - GET</h2>
 
 List a single restaurant. Return all of its fields.  
 
