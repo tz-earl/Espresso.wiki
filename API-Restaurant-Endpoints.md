@@ -2,7 +2,8 @@
 
 **Endpoints and HTTP verbs used for Espresso restaurants that have been implemented.**
 
-**N.B. All input string fields are silently truncated to 255 characters without reporting an error or raising an exception**
+**N.B. All input string fields are silently truncated to 255 characters without reporting an error or raising an exception if a
+field exceeds that number of characters**
 
 <h2>/restaurants - GET</h2>
 
