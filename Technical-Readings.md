@@ -118,3 +118,6 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 
 <em>The Twelve-Factor App</em>  
 <https://12factor.net/>
+
+<em>Docker Container Security 101: Risks and 33 Best Practices</em>  
+<https://www.stackrox.com/post/2019/09/docker-security-101/>
