@@ -1,4 +1,4 @@
-### Miscellaneous collection of tech resources ###
+### A Collection of Tech Resources ###
 
 **Automated testing**
 
@@ -118,6 +118,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 
 <em>Don’t Embed Configuration or Secrets in Docker Images</em>  
 <https://medium.com/@mccode/dont-embed-configuration-or-secrets-in-docker-images-7b2e0f916fdd>
+
+<em>Use bind mounts</em>  
+<https://docs.docker.com/storage/bind-mounts/>
 
 **Miscellaneous**
 
