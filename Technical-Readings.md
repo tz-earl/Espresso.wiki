@@ -119,6 +119,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Don’t Embed Configuration or Secrets in Docker Images</em>  
 <https://medium.com/@mccode/dont-embed-configuration-or-secrets-in-docker-images-7b2e0f916fdd>
 
+<em>Running Docker Container as a Non Root User</em>  
+<https://www.tutorialspoint.com/running-docker-container-as-a-non-root-user>
+
 <em>Use bind mounts</em>  
 <https://docs.docker.com/storage/bind-mounts/>
 
