@@ -165,18 +165,17 @@ and the resulting json response:
   "id": 6,
   "message": "Restaurant created with name: Kraving Kebab Pizza",
   "restaurant": {
-    "city": "San Francisco", 
+    "city": "Wood-Ridge",
     "creator": "barista-test-user@outlook.com",
-    "date_established": "Pre 2004", 
-    "email": null, 
-    "id": 2, 
-    "name": "Chutney", 
-    "phone_num": "(415) 931-5541", 
-    "state": "CA", 
-    "street": "511 Jones St", 
+    "email": "chinois-nj@gmail.com"
+    "id": 6, 
+    "name": "Kraving Kebab Pizza",
+    "phone_num": "201-555-7777",
+    "state": "NJ",
+    "street": "999 Hackensack St",
     "suite": null, 
-    "website": "https://www.chutneysanfrancisco.com/", 
-    "zip_code": "94102"
+    "website": "www.chinois-nj.com",
+    "zip_code": null
   }, 
   "success": true
 }
