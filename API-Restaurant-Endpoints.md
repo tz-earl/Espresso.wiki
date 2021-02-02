@@ -223,14 +223,14 @@ and the resulting json response:
     "city": "San Francisco", 
     "creator": "barista-test-user@outlook.com",
     "date_established": "Pre 2004", 
-    "email": null, 
+    "email": "mexicano-nj@gmail.com", 
     "id": 2, 
     "name": "Chutney", 
     "phone_num": "(415) 931-5541", 
     "state": "CA", 
     "street": "511 Jones St", 
     "suite": null, 
-    "website": "https://www.chutneysanfrancisco.com/", 
+    "website": "www.mexicano-nj.com", 
     "zip_code": "94102"
   }, 
   "success": true
