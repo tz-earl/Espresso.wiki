@@ -189,8 +189,9 @@ The json response:
 {
   "api_version": "2.0",
   "id": null,
-  "success": false,
-  "message": "Name of restaurant is required"
+  "message": "Name of restaurant is required",
+  "restaurant": null,
+  "success": false
 }
 ~~~~~
 
