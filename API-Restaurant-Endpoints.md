@@ -164,6 +164,20 @@ and the resulting json response:
   "api_version": "2.0",
   "id": 6,
   "message": "Restaurant created with name: Kraving Kebab Pizza",
+  "restaurant": {
+    "city": "San Francisco", 
+    "creator": "barista-test-user@outlook.com",
+    "date_established": "Pre 2004", 
+    "email": null, 
+    "id": 2, 
+    "name": "Chutney", 
+    "phone_num": "(415) 931-5541", 
+    "state": "CA", 
+    "street": "511 Jones St", 
+    "suite": null, 
+    "website": "https://www.chutneysanfrancisco.com/", 
+    "zip_code": "94102"
+  }, 
   "success": true
 }
 ~~~~~
@@ -205,7 +219,20 @@ and the resulting json response:
   "api_version": "2.0",
   "id": 6,
   "message": "Restaurant updated: Kraving Kebab Pizza",
-  "restaurant": null,
+  "restaurant": {
+    "city": "San Francisco", 
+    "creator": "barista-test-user@outlook.com",
+    "date_established": "Pre 2004", 
+    "email": null, 
+    "id": 2, 
+    "name": "Chutney", 
+    "phone_num": "(415) 931-5541", 
+    "state": "CA", 
+    "street": "511 Jones St", 
+    "suite": null, 
+    "website": "https://www.chutneysanfrancisco.com/", 
+    "zip_code": "94102"
+  }, 
   "success": true
 }
 ~~~~~
