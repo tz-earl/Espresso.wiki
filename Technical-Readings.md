@@ -125,6 +125,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Use bind mounts</em>  
 <https://docs.docker.com/storage/bind-mounts/>
 
+<em>Use volumes</em>  
+<https://docs.docker.com/storage/volumes/>
+
 <em>Docker Hardening Guide</em>  
 <https://docs.paloaltonetworks.com/cortex/cortex-xsoar/5-5/cortex-xsoar-admin/docker/docker-hardening-guide.html>
 
