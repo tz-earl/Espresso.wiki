@@ -131,6 +131,9 @@ https://medium.com/@armando_amador/how-to-make-http-requests-using-fetch-api-and
 <em>Docker Hardening Guide</em>  
 <https://docs.paloaltonetworks.com/cortex/cortex-xsoar/5-5/cortex-xsoar-admin/docker/docker-hardening-guide.html>
 
+<em>Docker Compose Up With Postgres Quick Tips</em>  
+<https://hashinteractive.com/blog/docker-compose-up-with-postgres-quick-tips/>
+
 **Miscellaneous**
 
 <em>ISO 8601 (Representation of dates and times)</em>  
